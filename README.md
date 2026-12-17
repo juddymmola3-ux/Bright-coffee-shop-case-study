@@ -16,16 +16,18 @@ The purpose of this analysis is to transform raw transactional data into meaning
 - Understand customer purchasing patterns.
 - Provide actionable recommendations to improve business performance.
 
+
 ## 🛠️ Tools and Technologies
 
 | Tool | Purpose |
 | --- | --- |
-| Databricks | Data processing and analysis |
-| SQL | Data querying, transformation and aggregation |
-| Microsoft Excel | Pivot tables, charts and analysis |
-| Miro | Project architecture and process flowcharts |
-| Microsoft PowerPoint | Executive presentation |
-| GitHub | Project documentation and version control |
+| <img src="https://cdn.simpleicons.org/databricks/FF3621" width="25"/> **Databricks** | Data processing and analysis |
+| <img src="https://cdn.simpleicons.org/postgresql/4169E1" width="25"/> **SQL** | Data querying, transformation and aggregation |
+| <img src="https://img.icons8.com/color/48/microsoft-excel-2019.png" width="25"/> **Microsoft Excel** | Pivot tables, charts and analysis |
+| <img src="https://cdn.simpleicons.org/miro/FFD02F" width="25"/> **Miro** | Project architecture and process flowcharts |
+| <img src="https://img.icons8.com/color/48/microsoft-powerpoint-2019.png" width="25"/> **Microsoft PowerPoint** | Executive presentation |
+| <img src="https://cdn.simpleicons.org/github/808080" width="25"/> **GitHub** | Project documentation and version control |
+
 
 ## 📂 Repository Structure
 
